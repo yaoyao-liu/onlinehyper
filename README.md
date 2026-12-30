@@ -27,7 +27,7 @@ Then, you need to install the following packages using `pip`:
 ```
 pip install tqdm scipy sklearn tensorboardX Pillow==6.2.2
 ```
-Next, clone this repository and enter the folder `online-hyperparameter-optimization`:
+Next, clone this repository and enter the folder `onlinehyper`:
 ```bash
 git clone https://github.com/yaoyao-liu/onlinehyper.git
 cd onlinehyper
